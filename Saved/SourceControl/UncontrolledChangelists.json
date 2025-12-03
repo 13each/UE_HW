@@ -1,0 +1,32 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"D:/UnrealProjects/HW_UE/Content/FirstPerson/Blueprints/BP_FirstPersonCharacter.uasset",
+				"D:/UnrealProjects/HW_UE/Content/FirstPerson/Blueprints/BP_CabbageProjectile.uasset",
+				"D:/UnrealProjects/HW_UE/Content/UserInterface/WBP_HUD.uasset",
+				"D:/UnrealProjects/HW_UE/Content/Blueprints/Drone/BP_GlitchDrone.uasset",
+				"D:/UnrealProjects/HW_UE/Content/Blueprints/Drone/BP_PatrolPoint.uasset",
+				"D:/UnrealProjects/HW_UE/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/4Q/EJY9N9L5ECJ6CHWY55IOEC.uasset",
+				"D:/UnrealProjects/HW_UE/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/P8/BJYQ1V0ZE6KXII7A66P4DD.uasset",
+				"D:/UnrealProjects/HW_UE/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/91/8BE2PW06B6HB6S4GPZ9XF7.uasset",
+				"D:/UnrealProjects/HW_UE/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/9Y/TL47CGIS87DE7Y6XDTWHDO.uasset",
+				"D:/UnrealProjects/HW_UE/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/8/9V/YH4O5A04EDHQMDTU7LR82K.uasset",
+				"D:/UnrealProjects/HW_UE/Content/Blueprints/Enumiration/Enum_EGlitchState.uasset",
+				"D:/UnrealProjects/HW_UE/Content/FirstPerson/Blueprints/BP_EnemyProjectile.uasset",
+				"D:/UnrealProjects/HW_UE/Content/Blueprints/Loot/BP_Credit.uasset",
+				"D:/UnrealProjects/HW_UE/Content/Blueprints/Drone/BP_GlitchBoss.uasset",
+				"D:/UnrealProjects/HW_UE/Content/FirstPerson/Lvl_FirstPerson.umap",
+				"D:/UnrealProjects/HW_UE/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/BU/4QD84FF2C5HME1UKFVT1LF.uasset",
+				"D:/UnrealProjects/HW_UE/Content/Blueprints/Loot/BP_VendingMachine.uasset",
+				"D:/UnrealProjects/HW_UE/Content/Blueprints/Loot/WBP_ShopUI.uasset",
+				"D:/UnrealProjects/HW_UE/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/NU/K355YWI63A69VMDL26POOG.uasset",
+				"D:/UnrealProjects/HW_UE/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/8/3X/D4EVRS1G9T8SRH5V6SVXKQ.uasset",
+				"D:/UnrealProjects/HW_UE/Content/FirstPerson/Blueprints/BP_GlitchDrone.uasset"
+			]
+		}
+	]
+}

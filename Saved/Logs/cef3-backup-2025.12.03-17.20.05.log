@@ -1,0 +1,13 @@
+[9360:25928:1203/171722.219:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[9360:25928:1203/171722.386:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[31480:29932:1203/171735.159:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-0239121EA906109ED27ADA5932C610EF will be ignored
+[9360:6472:1203/171736.238:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,9]
+[9360:25928:1203/171736.573:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[9360:25928:1203/171736.574:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[9360:25928:1203/171736.574:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[9360:25928:1203/171736.574:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[9360:6472:1203/171736.588:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[26012:30308:1203/171946.080:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[26012:30308:1203/171946.082:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[9360:6472:1203/192532.992:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[9360:25928:1203/202005.078:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

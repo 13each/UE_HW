@@ -1,0 +1,10 @@
+[23744:22668:1201/182144.429:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[23744:22668:1201/182144.538:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[23744:24408:1201/182152.157:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,5]
+[23744:22668:1201/182152.460:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[23744:22668:1201/182152.461:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[23744:22668:1201/182152.461:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[23744:22668:1201/182152.461:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[23744:24408:1201/182152.690:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[23744:24408:1201/200742.785:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[23744:22668:1201/212144.545:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
